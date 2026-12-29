@@ -37,4 +37,4 @@ Compartido por todas: `assets/img/` (logos), `assets/paso.js` (transiciones), fa
 - No quites `data-netlify="true"`, `name` ni el campo oculto `web` de los formularios: así llegan los correos a Netlify.
 - No quites la etiqueta `google-site-verification` de `index.html`.
 - No vuelvas a subir carpetas arrastrándolas a Netlify: reemplazaría el sitio con una versión vieja.
-- No guardes aquí claves ni datos personales.
+- Este repositorio es público: no guardes claves, datos personales, borradores ni material inédito.
