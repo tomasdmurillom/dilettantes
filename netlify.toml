@@ -1,0 +1,17 @@
+# El sitio es estático: se publica la raíz tal cual, sin compilar.
+[build]
+  publish = "."
+  command = ""
+
+# Archivos internos: no deben verse en la web pública.
+[[redirects]]
+  from = "/CLAUDE.md"
+  to = "/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/netlify.toml"
+  to = "/"
+  status = 302
+  force = true
